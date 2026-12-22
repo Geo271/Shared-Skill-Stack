@@ -29,6 +29,23 @@ In an **Agentic SDLC (ASDLC)**, AI agents execute multi-step workflows across th
 - **4. Review**: Audit diffs against security (OWASP), accessibility, and quality standards (`sloplint`, `/impeccable audit`) before human review.
 - **5. Operate & Triage**: Diagnose runtime/production issues from real logs with root-cause Why/How + ranked fixes (`Ranked Debugging`).
 
+## OWASP 12-Point Security & Input Validation Gate
+
+Before marking any web app, API, or form complete, verify all 12 controls (especially **strict validation on every input**):
+
+1. **Strict Input Validation (Every Field)**: Validate type, length, format, range, and allowlist on **both client and server** (e.g., Zod/Valibot/Pydantic); reject unexpected keys and malformed payloads with `400`.
+2. **Broken Access Control / IDOR**: Enforce server-side authorization & resource ownership checks on every route and query — never trust client-supplied `userId` or role flags.
+3. **Injection Prevention (SQLi / NoSQLi / Command)**: Use parameterized queries/ORMs exclusively; never concatenate raw user input into SQL, shell commands, or regexes.
+4. **XSS & Output Encoding**: Escape rendered output, avoid `dangerouslySetInnerHTML`/`innerHTML`, and sanitize any rich HTML with a strict allowlist (e.g., DOMPurify).
+5. **Authentication & Session Safety**: Hash passwords with Argon2/bcrypt, use `HttpOnly` + `Secure` + `SameSite` cookies, and enforce token expiration.
+6. **CSRF & Strict CORS**: Lock CORS to explicit trusted origins (never `*` with credentials) and protect state-changing cookie routes against CSRF.
+7. **Secrets & Config Hygiene**: Keep API keys and DB credentials in server-side `.env` (gitignored); never expose secrets in frontend bundles or logs.
+8. **Rate Limiting & Abuse Protection**: Apply rate limits on auth, search, upload, and AI endpoints to prevent brute-force and quota drain.
+9. **Security Headers & CSP**: Set `Content-Security-Policy`, `X-Content-Type-Options: nosniff`, `X-Frame-Options` / `frame-ancestors`, and `Referrer-Policy`.
+10. **Safe File Uploads & Path Traversal**: Validate MIME type + magic bytes + max file size, rename stored files to UUIDs, and block `../` path traversal.
+11. **Dependency & Supply Chain Audit**: Run `npm audit` / `cargo audit` / `pip-audit` and remove unused or vulnerable packages.
+12. **Safe Error Handling & Logging**: Return generic user-facing errors (no stack traces or SQL errors in HTTP responses) while logging structured details server-side without PII/tokens.
+
 ---
 
 ## Boundaries & Non-Goals

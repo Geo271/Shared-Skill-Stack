@@ -36,13 +36,13 @@ Context Lake (Graphify)
 | `hallmark` | Together AI anti-slop design floor + `sloplint` real-browser linter. | https://github.com/Nutlope/hallmark (`npx skills add nutlope/hallmark -g`) |
 | `impeccable` | Virtual design director (`audit`, `critique`, `polish`, `harden`). | https://github.com/pbakaus/impeccable (`npx impeccable install`) |
 | `taste-skill` | Curated frontend art directions + tunable design dials. | https://github.com/Leonxlnx/taste-skill (`npx skills add Leonxlnx/taste-skill`) |
-| `ui-craft-stack` | Unifies Hallmark with `shadcn/ui` (https://ui.shadcn.com), `lucide-react` (https://lucide.dev), and `motion` (https://motion.dev). | Included in `skills/ui-craft-stack/` |
+| `ui-craft-stack` | Unifies Hallmark with `shadcn/ui` (https://ui.shadcn.com), `lucide-react` (https://lucide.dev), `motion` (https://motion.dev), and `gsap` (https://gsap.com). | Included in `skills/ui-craft-stack/` |
 
 ### 3. Engineering & Agentic SDLC (ASDLC)
 | Skill | What It Does | Location |
 |---|---|---|
 | `architecture-and-dfd` | **Plan stage**: Breaks specs/rubrics into modules and Mermaid DFDs for HITL approval before coding. | `skills/architecture-and-dfd/` |
-| `evidence-based-asdlc` | **Test & Review stages**: Enforces Agentic SDLC (Context Lake, HITL gates, OWASP checks, real terminal/test proof, complete runnable code). | `skills/evidence-based-asdlc/` |
+| `evidence-based-asdlc` | **Test & Review stages**: Enforces Agentic SDLC (Context Lake, HITL gates, OWASP 12-point security & strict input validation on every field, real terminal/test proof, complete runnable code). | `skills/evidence-based-asdlc/` |
 | `ranked-debugging` | **Operate & Triage stage**: Explains Why & How a bug happened in plain terms + 1–3 ranked fixes with trade-offs. | `skills/ranked-debugging/` |
 | `backend-api-and-schema-contracts` | Strict API & schema contracts before implementation. | `skills/backend-api-and-schema-contracts/` |
 | `automated-test-harness` | Deterministic unit/integration test harness workflow. | `skills/automated-test-harness/` |

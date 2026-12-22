@@ -1,6 +1,6 @@
 ---
 name: ui-craft-stack
-description: "Global anti-AI-slop UI engineering and design stack. Unifies Hallmark (design direction and browser linting), shadcn/ui (accessible owned components), Lucide icons, and Motion (purposeful physics animations). Use whenever creating, styling, or redesigning web apps, dashboards, landing pages, or UI components."
+description: "Global anti-AI-slop UI engineering and design stack. Unifies Hallmark (design direction and browser linting), shadcn/ui (accessible owned components), Lucide icons, Motion (UI micro-interactions), and GSAP (scroll/timeline choreography). Use whenever creating, styling, or redesigning web apps, dashboards, landing pages, or UI components."
 ---
 
 # UI Craft Stack (Anti-AI-Slop Standard)
@@ -31,7 +31,7 @@ Run inside every new React, Next.js, or Vite project (the `shadcn` CLI is instal
 
 ```bash
 shadcn init
-npm install lucide-react motion
+npm install lucide-react motion gsap
 ```
 
 Add only the `shadcn/ui` primitives the UI actually needs:
@@ -61,6 +61,12 @@ shadcn add button card dialog dropdown-menu input label select tabs tooltip
 - Animations must clarify state or spatial movement (drawer slide, tab indicator, modal enter/exit, list reorder) — never decorative floating, pulsing, or slow fade-ins.
 - Keep UI micro-interactions snappy (`0.15s`–`0.25s`, `easeOut` or crisp spring like `{ type: "spring", stiffness: 420, damping: 32 }`).
 - Animate GPU-composited properties only (`transform`, `opacity`). Never animate `width`, `height`, `top`, or `left` in hot paths unless using `layout` carefully.
+
+### `gsap` (Scroll & Timeline Choreography)
+- Use `gsap` (+ `ScrollTrigger` / `@gsap/react` `useGSAP`) for sequenced hero timelines, scroll-pinned sections, or scrubbed visual narratives where `motion` state transitions are not enough.
+- Always clean up animations inside `useGSAP()` or `gsap.context()` so React strict-mode remounts never leak tweens.
+- Always wrap scroll/timeline animations in `gsap.matchMedia()` checking `(prefers-reduced-motion: no-preference)` so reduced-motion users get static, readable layouts.
+- Animate GPU-composited properties (`x`, `y`, `scale`, `rotation`, `opacity`) only; never fight `motion` on the same DOM node.
 
 ---
 
