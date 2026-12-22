@@ -30,6 +30,8 @@ Context Lake (Graphify)
 | `ponytail-caveman` | Combined global skill unifying Ponytail + Caveman with `lite` / `full` / `ultra` / `off` levels. | Included in `skills/ponytail-caveman/` |
 | `graphify` | Turns codebases, PDFs, and notes into a local AST + knowledge graph (`graphify-out/`) so agents stop blindly grepping 40 files. | https://github.com/Graphify-Labs/graphify |
 
+> **Combined vs. Separate (`ponytail-caveman`):** Keep `caveman` and `ponytail` separate in `skills/` so you can pull upstream updates cleanly, but enable the **combined `ponytail-caveman`** skill as your default global rule (lower system-prompt overhead, zero rule conflicts, single `/ponytail-caveman lite|full|ultra|off` toggle). Switch to `normal mode` whenever writing essays, reports, or full-prose assignments.
+
 ### 2. Anti-AI-Slop UI Craft
 | Skill | What It Does | Upstream Link / Install |
 |---|---|---|
