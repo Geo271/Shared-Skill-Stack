@@ -6,14 +6,16 @@ Includes the plain, Discord-ready presentation deck: [`AI_Subscription_Mastery_S
 
 ---
 
-## The 5-Step Flow
+## The Agentic SDLC (ASDLC) Flow
+
+Grounded in [Port.io's Agentic SDLC framework](https://www.port.io/blog/agentic-sdlc-software-lifecycle-rebuilt-around-agents) (**Context Lake** + **Plan -> Build -> Test -> Review -> Operate** + **Human-in-the-Loop Governance**):
 
 ```text
-1. Map Context (Graphify)
-   -> 2. Plan First (Architecture & DFD)
-      -> 3. Build Lean (Caveman + Ponytail)
-         -> 4. Craft UI (Hallmark + Impeccable + Taste + shadcn/ui)
-            -> 5. Debug & Prove (Ranked Debugging + Evidence-Based ADSCLC)
+Context Lake (Graphify)
+   -> 1. Plan (Architecture & DFD + Human-in-the-Loop approval)
+      -> 2. Build (Caveman + Ponytail + UI Craft Stack)
+         -> 3. Test & Review (Evidence-Based Agentic SDLC + sloplint + OWASP checks)
+            -> 4. Operate & Triage (Ranked Debugging from real logs)
 ```
 
 ---
@@ -36,12 +38,12 @@ Includes the plain, Discord-ready presentation deck: [`AI_Subscription_Mastery_S
 | `taste-skill` | Curated frontend art directions + tunable design dials. | https://github.com/Leonxlnx/taste-skill (`npx skills add Leonxlnx/taste-skill`) |
 | `ui-craft-stack` | Unifies Hallmark with `shadcn/ui` (https://ui.shadcn.com), `lucide-react` (https://lucide.dev), and `motion` (https://motion.dev). | Included in `skills/ui-craft-stack/` |
 
-### 3. Engineering & ADSCLC (AI-Driven Software Development Lifecycle)
+### 3. Engineering & Agentic SDLC (ASDLC)
 | Skill | What It Does | Location |
 |---|---|---|
-| `architecture-and-dfd` | Breaks specs/rubrics into modules and Mermaid Data Flow Diagrams before coding. | `skills/architecture-and-dfd/` |
-| `evidence-based-adsclc` | Enforces ADSCLC phase verification, real terminal/test proof before claiming "done", and complete runnable code (no `// ...` placeholders). | `skills/evidence-based-adsclc/` |
-| `ranked-debugging` | Explains Why & How a bug happened in plain terms + 1–3 ranked fixes with trade-offs. | `skills/ranked-debugging/` |
+| `architecture-and-dfd` | **Plan stage**: Breaks specs/rubrics into modules and Mermaid DFDs for HITL approval before coding. | `skills/architecture-and-dfd/` |
+| `evidence-based-asdlc` | **Test & Review stages**: Enforces Agentic SDLC (Context Lake, HITL gates, OWASP checks, real terminal/test proof, complete runnable code). | `skills/evidence-based-asdlc/` |
+| `ranked-debugging` | **Operate & Triage stage**: Explains Why & How a bug happened in plain terms + 1–3 ranked fixes with trade-offs. | `skills/ranked-debugging/` |
 | `backend-api-and-schema-contracts` | Strict API & schema contracts before implementation. | `skills/backend-api-and-schema-contracts/` |
 | `automated-test-harness` | Deterministic unit/integration test harness workflow. | `skills/automated-test-harness/` |
 
