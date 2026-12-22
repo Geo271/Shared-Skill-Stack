@@ -59,3 +59,16 @@ Copy the folders inside `skills/` into your agent's global skills directory:
 - **Antigravity / Gemini**: `~/.gemini/config/skills/`
 - **Claude Code**: `~/.claude/skills/`
 - **Universal (`npx skills`)**: `~/.agents/skills/`
+
+---
+
+## Starting Task: Build a Web App With This Skill Stack
+
+Practice the full Agentic SDLC flow on a real starter project (e.g., **Student Task & Budget Tracker** — Auth, CRUD Tasks, Expense Totals, API + DB):
+
+1. **Plan (HITL Gate)** — Paste this first:
+   > "Using `architecture-and-dfd`, design a minimal Student Task & Budget Tracker (auth, CRUD tasks, expense totals). Output module list, Zod input schemas, and Mermaid DFD only. Wait for my approval."
+2. **Build Lean + Anti-Slop UI + OWASP 12** — After approving the plan:
+   > "Approved. Bootstrap `ui-craft-stack` (`shadcn/ui`, `lucide-react`, `motion`, `gsap`) and implement Phase 1 using `ponytail-caveman` and `evidence-based-asdlc`. Validate every input with Zod on both client and server and enforce the OWASP 12 security checklist."
+3. **Verify, Debug & Map Context Lake** — Before finishing:
+   > "Run build, unit tests, `npm audit`, and `sloplint --render`. If anything fails, diagnose with `ranked-debugging`. Show real terminal output as proof, then run `/graphify` so future sessions query the graph."
