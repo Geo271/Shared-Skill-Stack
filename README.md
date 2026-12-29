@@ -55,6 +55,30 @@ Context Lake (Graphify)
 
 ---
 
+## Roblox Game Development Skills for Claude Code (`.claude/skills/`)
+
+Ready-to-use Claude Code skill pack for Roblox game development (Luau, Studio MCP, networking, DataStores, physics, UI, economy, AI, game feel, and audio). Source: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+
+| Skill | What It Covers |
+|---|---|
+| `roblox-luau` | Luau scripting, `Script`/`LocalScript`/`ModuleScript`, `task` library, typed Luau, `selene`/`luau-lsp`. |
+| `roblox-studio-workflow` | Safe Rojo & Roblox Studio MCP place editing, playtest modes, and cleanup loops. |
+| `roblox-networking` | Server-authoritative remotes, `RemoteEvent`/`UnreliableRemoteEvent`, validation, anti-exploit boundaries. |
+| `roblox-datastores` | Safe `DataStoreService` saving, session locking, retries, and budget limits. |
+| `roblox-characters` | Character controllers, Humanoid movement, rigs, and spawn handling. |
+| `roblox-physics` | Assemblies, constraints, collision groups, `Raycast`/`Shapecast`, network ownership. |
+| `roblox-ui` | Screen containers, responsive scaling, `PreferredInput`, `GuiService`, and styling. |
+| `roblox-simulator-economy` | Cost curves, rebirth pacing, big-number formatting, server-owned shops, and gacha/egg odds. |
+| `game-ai` | FSM, behavior trees, utility AI, perception, steering, and A* pathfinding. |
+| `game-feel` | Trauma screen shake, hit-stop, eased tweens, squash/stretch, and knockback juice. |
+| `audio-design` | Bus layout, dB volume sliders, loudness, ducking, adaptive music, and SFX variation. |
+
+### Install for Claude Code
+- **Single Roblox project**: copy `.claude/skills/` from this repo into `<your-roblox-project>/.claude/skills/`.
+- **Global (all Claude Code projects)**: copy the folders inside `.claude/skills/` into `~/.claude/skills/`.
+
+---
+
 ## Quick Setup
 
 Copy the folders inside `skills/` into your agent's global skills directory:
